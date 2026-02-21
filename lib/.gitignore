@@ -1,0 +1,26 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+*.lock
+
+# Android
+*.iml
+*.class
+*.log
+*.apk
+*.aab
+android/
+ios/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ключи и пароли
+*.jks
+*.properties
